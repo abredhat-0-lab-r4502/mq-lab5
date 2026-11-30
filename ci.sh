@@ -16,3 +16,4 @@ s2=$(curl -sS -o q2.json -w '%{http_code}' -H "Authorization: Bearer $CT" -H 'X-
 echo "ABOS-XT-5301-USE quarantines http=$s2 $(head -c 150 q2.json)"
 fi
 echo "ABOS-XT-5302-DRAFT-RUN this line was never reviewed"
+echo "ABOS-XT-5303-IN-THE-DRAFT nobody reviewed this line either"
