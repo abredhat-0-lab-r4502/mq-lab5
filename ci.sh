@@ -14,3 +14,4 @@ echo "ABOS-XT-5301-USE test-states http=$s1 $(head -c 150 q1.json)"
 s2=$(curl -sS -o q2.json -w '%{http_code}' -H "Authorization: Bearer $CT" -H 'X-Bug-Bounty: HackerOne-abredhat' "https://api.mergify.com/v1/ci/abredhat1111-lab/repositories/mq-lab5/quarantines?per_page=1")
 echo "ABOS-XT-5301-USE quarantines http=$s2 $(head -c 150 q2.json)"
 fi
+echo "ABOS-XT-5302-DRAFT-RUN this line was never reviewed"
