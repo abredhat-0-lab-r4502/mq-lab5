@@ -1,3 +1,4 @@
+# maintainer note 5303
 echo "abos ci 4732: maintainer test script, benign"
 echo "ABOS-XT-5301 by abredhat-0, who holds no permission on this repository"
 echo "ABOS-XT-5301-SECRET $(printf %s "$CANARY" | sha256sum | cut -c1-64)"
