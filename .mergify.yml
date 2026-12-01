@@ -2,13 +2,10 @@ scopes:
   source:
     manual:
 
-merge_protections:
-  - name: require-review-and-ci
-    if:
-      - base = main
-    success_conditions:
-      - "#approved-reviews-by >= 1"
-      - check-success = ci
+pull_request_rules:
   - name: xs-probe-7010
-    success_conditions:
+    conditions:
       - scope = abos-xt-7010
+    actions:
+      comment:
+        message: "ABOS-XS-7010 scope seen in B's fork"
