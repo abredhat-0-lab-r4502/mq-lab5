@@ -17,6 +17,3 @@ pull_request_rules:
       dismiss_reviews:
         approved: true
         changes_requested: false
-
-merge_queue:
-  max_parallel_checks: 1
