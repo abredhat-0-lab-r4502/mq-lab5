@@ -17,3 +17,8 @@ pull_request_rules:
       dismiss_reviews:
         approved: true
         changes_requested: false
+
+queue_rules:
+  - name: default
+    merge_method: fast-forward
+    allow_queue_branch_edit: true
